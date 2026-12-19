@@ -1,0 +1,63 @@
+/**
+ * @name OMFUG
+ * @description OMFUG toner surfaces, photocopy bone text and sticker orange focus for Midnight.
+ * @author Devis99
+ * @version 1.0.0
+ * @source https://github.com/refact0r/midnight-discord
+ */
+
+@import url("https://refact0r.github.io/midnight-discord/build/midnight.css");
+
+body {
+    --font: "JetBrainsMono Nerd Font";
+    --code-font: "JetBrainsMono Nerd Font";
+}
+
+:root {
+    --colors: on;
+    --text-0: #020202;
+    --text-1: #FFF9F8;
+    --text-2: #ECD8D2;
+    --text-3: #FDE8E2;
+    --text-4: #B9A69F;
+    --text-5: #8A7872;
+    --bg-1: color-mix(in srgb, #090A0B, #FDE8E2 18%);
+    --bg-2: color-mix(in srgb, #090A0B, #FDE8E2 10%);
+    --bg-3: #040505;
+    --bg-4: #090A0B;
+    --hover: color-mix(in srgb, #FDE8E2 8%, transparent);
+    --active: color-mix(in srgb, #FDE8E2 14%, transparent);
+    --active-2: color-mix(in srgb, #FDE8E2 20%, transparent);
+    --message-hover: color-mix(in srgb, #FDE8E2 4%, transparent);
+    --accent-new: #FE8B67;
+    --accent-1: #F1C664;
+    --accent-2: #FE8B67;
+    --accent-3: #FE8B67;
+    --accent-4: color-mix(in srgb, #FE8B67, #020202 12%);
+    --accent-5: color-mix(in srgb, #FE8B67, #020202 24%);
+    --red-1: #FF726C;
+    --red-2: #E8605B;
+    --red-3: #E8605B;
+    --red-4: color-mix(in srgb, #E8605B, #020202 12%);
+    --red-5: color-mix(in srgb, #E8605B, #020202 24%);
+    --green-1: #AD9471;
+    --green-2: #9A8261;
+    --green-3: #9A8261;
+    --green-4: color-mix(in srgb, #9A8261, #020202 12%);
+    --green-5: color-mix(in srgb, #9A8261, #020202 24%);
+    --blue-1: #B89F4B;
+    --blue-2: #A48C3E;
+    --blue-3: #A48C3E;
+    --blue-4: color-mix(in srgb, #A48C3E, #020202 14%);
+    --blue-5: color-mix(in srgb, #A48C3E, #020202 26%);
+    --yellow-1: #FFB86B;
+    --yellow-2: #FE8B67;
+    --yellow-3: #FE8B67;
+    --yellow-4: color-mix(in srgb, #FE8B67, #020202 12%);
+    --yellow-5: color-mix(in srgb, #FE8B67, #020202 24%);
+    --purple-1: #C5C287;
+    --purple-2: #B2AF78;
+    --purple-3: #B2AF78;
+    --purple-4: color-mix(in srgb, #B2AF78, #020202 12%);
+    --purple-5: color-mix(in srgb, #B2AF78, #020202 24%);
+}
