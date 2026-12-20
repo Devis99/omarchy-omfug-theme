@@ -2,7 +2,7 @@
 
 ## Identity
 
-The theme follows how punk came to be: a record, a room, four people, a singer, a few kids at the back, one of them going home to pick up a bass, and a fresh flyer for the next gig. It should feel hand-made, cheap and loud, then get out of the way. It should not feel like a band T-shirt, a safety-pin costume, neon or a tidy retro poster.
+The theme follows how punk came to be: a record, a room, four people, a singer, a few kids at the back, one of them going home to pick up a bass, a fresh flyer for the next gig, and the club dog asleep on the amp when everybody has gone. It should feel hand-made, cheap and loud, then get out of the way. It should not feel like a band T-shirt, a safety-pin costume, neon or a tidy retro poster.
 
 The material is the gig flyer: photocopier toner, scissors, glue and one spot colour. Each wall gets one loud ink, and no two walls tell their story the same way.
 
@@ -47,13 +47,15 @@ One shared black, bone lights, one loud ink. Keep the left side or the centre ca
 | Room | Pink | Bulbs snap on one by one, then the stroke | Bulbs dip on the loud notes; once, the power goes |
 | Bass | Mustard yellow | Floor, amp, player, then three brush hits | Torn paper off the strings, light along the real cable |
 | Downstroke | Yellow | Three inks slide into register | The photocopier jams on every strum |
-| Flyer | Orange | Old posters slapped up, then the sheet lands crumpled and is smoothed flat | The wind peels the loose corner and drops it |
+| Flyer | Orange | Old posters slapped up, then the sheet lands crumpled and is smoothed flat; the light moves off | Two cars pass, and the headlights drag a shadow across the poster |
+| Dog | Army green | Amp and dog land, then the green is rolled on | The amp hums: slow, grainy ripples through the green, while the dog sleeps on |
 
 ## Motion rules
 
 - One idea per wall. Never the same effect twice.
 - Hard cuts. Marks are redrawn twelve times a second, like scratches on film. Soft fades only where light or paper needs one.
 - Long quiet stretches; the noise comes in bursts.
+- People and animals stay still, like the photographs they are. Only paper, paint, print and light move.
 - Marks come out of something in the picture: a headphone, a mouth, a string, a bulb.
 - No readable words, no music notes.
 - The settled picture is exactly the still.

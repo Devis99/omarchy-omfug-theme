@@ -10,7 +10,7 @@ Somebody hears a record. Somebody finds a bar that will have them. Four people c
 
 Every wall builds itself when you switch to it, then plays on quietly: paper gets slapped down, lamps snap on, paint goes on in one go.
 
-<p align="center"><img src="preview-live.gif" alt="Short moments from the eight live walls" width="100%"></p>
+<p align="center"><img src="preview-live.gif" alt="Short moments from the nine live walls" width="100%"></p>
 
 ## Install
 
@@ -22,7 +22,7 @@ omarchy theme install https://github.com/Devis99/omarchy-omfug-theme
 
 - Core Omarchy palette with photocopier-black surfaces, warm white text, sticker orange focus and a flat orange window border.
 - App overrides for btop, GTK, Discord (Vencord), Zed, Zen, the Omarchy shell, cava and cliamp.
-- Eight 4K wallpapers, each with its own intro and its own silent loop in 4K at 60 fps.
+- Nine 4K wallpapers, each with its own intro and its own silent loop in 4K at 60 fps.
 - A named Base24 palette in `omfug-base24.yaml`.
 
 ## Wallpapers
@@ -40,8 +40,8 @@ omarchy theme install https://github.com/Devis99/omarchy-omfug-theme
   </tr>
   <tr>
     <td><img src="backgrounds/07-downstroke.webp" alt="A guitarist bent over the guitar, two yellow paint strokes crossing behind"><br><sub>07 Downstroke — The photocopier jams</sub></td>
-    <td><img src="backgrounds/08-flyer.webp" alt="Someone in a leather jacket pastes a big blank orange sheet onto a wall of torn posters"><br><sub>08 Flyer — The wind wants it back</sub></td>
-    <td></td>
+    <td><img src="backgrounds/08-flyer.webp" alt="Someone in a leather jacket pastes a big blank orange sheet onto a wall of torn posters"><br><sub>08 Flyer — Headlights. Keep pasting</sub></td>
+    <td><img src="backgrounds/09-dog.webp" alt="A black dog in a spiked collar dozes on top of a battered guitar amp, army-green paint behind"><br><sub>09 Dog — The amp is still on</sub></td>
   </tr>
 </table>
 

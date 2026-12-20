@@ -1,6 +1,6 @@
 # Wallpaper sources
 
-All eight walls started as Midjourney V9 pictures generated for this theme. They show imagined scenes, not real people, bands or documentary photographs. No existing photograph was used as a source.
+All nine walls started as Midjourney V9 pictures generated for this theme. They show imagined scenes, not real people, bands or documentary photographs. No existing photograph was used as a source.
 
 We then recoloured each picture to one shared palette (photocopier black, bone lights, one loud ink), exported it at 3840 × 2160 as WebP, and made the motion ourselves in code.
 
@@ -14,6 +14,7 @@ We then recoloured each picture to one shared palette (photocopier black, bone l
 | 06-bass | One of them, home again, with a bass | 723aa765-c2b9-4b52-91ae-7b15b53fe85a |
 | 07-downstroke | And then on stage | 916f31f3-b141-41c0-bae0-a9badad86ff9 |
 | 08-flyer | Pasting up the next gig | 9768630a-70e5-412e-8000-71d10f0321e7 |
+| 09-dog | After closing time | 6634d52c-a04b-4762-a315-3df220a84704 |
 
 ## Motion
 
