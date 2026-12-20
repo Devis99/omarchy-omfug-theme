@@ -10,7 +10,7 @@ Somebody hears a record. Somebody finds a bar that will have them. Four people c
 
 Every wall builds itself when you switch to it, then plays on quietly: paper gets slapped down, lamps snap on, paint goes on in one go.
 
-<p align="center"><img src="preview-live.gif" alt="Short moments from the seven live walls" width="100%"></p>
+<p align="center"><img src="preview-live.gif" alt="Short moments from the eight live walls" width="100%"></p>
 
 ## Install
 
@@ -22,7 +22,7 @@ omarchy theme install https://github.com/Devis99/omarchy-omfug-theme
 
 - Core Omarchy palette with photocopier-black surfaces, warm white text, sticker orange focus and a flat orange window border.
 - App overrides for btop, GTK, Discord (Vencord), Zed, Zen, the Omarchy shell, cava and cliamp.
-- Seven 4K wallpapers, each with its own intro and its own silent loop in 4K at 60 fps.
+- Eight 4K wallpapers, each with its own intro and its own silent loop in 4K at 60 fps.
 - A named Base24 palette in `omfug-base24.yaml`.
 
 ## Wallpapers
@@ -34,13 +34,13 @@ omarchy theme install https://github.com/Devis99/omarchy-omfug-theme
     <td><img src="backgrounds/03-count.webp" alt="A four-piece band in leather jackets on torn red paper"><br><sub>03 Count — One, two, three, four</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-crowd.webp" alt="A singer at the microphone above the crowd, a blue brush stroke behind"><br><sub>04 Crowd — The paint is the voice</sub></td>
+    <td><img src="backgrounds/04-crowd.webp" alt="A singer at the microphone above the crowd, a coral brush stroke behind"><br><sub>04 Crowd — The paint is the voice</sub></td>
     <td><img src="backgrounds/05-room.webp" alt="Seen from behind a denim jacket, a band plays to a few people in a bare room, a pink stroke across the picture"><br><sub>05 Room — The wiring can't take the volume</sub></td>
     <td><img src="backgrounds/06-bass.webp" alt="A bass player cross-legged on the floor with a small amp and yellow paint"><br><sub>06 Bass — Every note runs down the cable</sub></td>
   </tr>
   <tr>
     <td><img src="backgrounds/07-downstroke.webp" alt="A guitarist bent over the guitar, two yellow paint strokes crossing behind"><br><sub>07 Downstroke — The photocopier jams</sub></td>
-    <td></td>
+    <td><img src="backgrounds/08-flyer.webp" alt="Someone in a leather jacket pastes a big blank orange sheet onto a wall of torn posters"><br><sub>08 Flyer — The wind wants it back</sub></td>
     <td></td>
   </tr>
 </table>

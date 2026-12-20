@@ -2,7 +2,7 @@
 
 ## Identity
 
-The theme follows how punk came to be: a record, a room, four people, a singer, a few kids at the back, and one of them going home to pick up a bass. It should feel hand-made, cheap and loud, then get out of the way. It should not feel like a band T-shirt, a safety-pin costume, neon or a tidy retro poster.
+The theme follows how punk came to be: a record, a room, four people, a singer, a few kids at the back, one of them going home to pick up a bass, and a fresh flyer for the next gig. It should feel hand-made, cheap and loud, then get out of the way. It should not feel like a band T-shirt, a safety-pin costume, neon or a tidy retro poster.
 
 The material is the gig flyer: photocopier toner, scissors, glue and one spot colour. Each wall gets one loud ink, and no two walls tell their story the same way.
 
@@ -43,10 +43,11 @@ One shared black, bone lights, one loud ink. Keep the left side or the centre ca
 | Riff | Denim blue | The needle drops, the picture is stuck down piece by piece | Paper lightning out of the headphones |
 | Door | Blue and door light | Paper wall and speaker arrive | The lamp swings |
 | Count | Red | Four beats bring in the band | Stage lights on one, two, three, four |
-| Crowd | Sea blue | Singer, microphone and audience stuck down, then one stroke | The stroke is painted over again with every shout, and dries |
+| Crowd | Sticker orange | Singer, microphone and audience stuck down, then one stroke | The stroke is painted over again with every shout, and dries |
 | Room | Pink | Bulbs snap on one by one, then the stroke | Bulbs dip on the loud notes; once, the power goes |
 | Bass | Mustard yellow | Floor, amp, player, then three brush hits | Torn paper off the strings, light along the real cable |
 | Downstroke | Yellow | Three inks slide into register | The photocopier jams on every strum |
+| Flyer | Orange | Old posters slapped up, then the sheet lands crumpled and is smoothed flat | The wind peels the loose corner and drops it |
 
 ## Motion rules
 
