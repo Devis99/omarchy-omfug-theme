@@ -1,8 +1,8 @@
-# OMFUG: photocopy bone text, mustard playback, sticker orange focus, red alarms.
+# OMFUG: photocopy bone text, old brass playback, taxi yellow focus, red alarms.
 # thpm:cliamp-use-native
-accent = "#FE8B67"
-bright_fg = "#FFF9F8"
-fg = "#FDE8E2"
-green = "#9A8261"
-yellow = "#FE8B67"
-red = "#E8605B"
+accent = "#F4D22C"
+bright_fg = "#FFF8F0"
+fg = "#F4E6D8"
+green = "#7FAACB"
+yellow = "#F4D22C"
+red = "#EE5540"

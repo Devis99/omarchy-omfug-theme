@@ -1,6 +1,6 @@
 /**
  * @name OMFUG
- * @description OMFUG toner surfaces, photocopy bone text and sticker orange focus for Midnight.
+ * @description OMFUG club black surfaces, photocopy bone text and taxi yellow focus for Midnight.
  * @author Devis99
  * @version 1.0.0
  * @source https://github.com/refact0r/midnight-discord
@@ -15,49 +15,49 @@ body {
 
 :root {
     --colors: on;
-    --text-0: #020202;
-    --text-1: #FFF9F8;
-    --text-2: #ECD8D2;
-    --text-3: #FDE8E2;
-    --text-4: #B9A69F;
-    --text-5: #8A7872;
-    --bg-1: color-mix(in srgb, #090A0B, #FDE8E2 18%);
-    --bg-2: color-mix(in srgb, #090A0B, #FDE8E2 10%);
-    --bg-3: #040505;
-    --bg-4: #090A0B;
-    --hover: color-mix(in srgb, #FDE8E2 8%, transparent);
-    --active: color-mix(in srgb, #FDE8E2 14%, transparent);
-    --active-2: color-mix(in srgb, #FDE8E2 20%, transparent);
-    --message-hover: color-mix(in srgb, #FDE8E2 4%, transparent);
-    --accent-new: #FE8B67;
-    --accent-1: #F1C664;
-    --accent-2: #FE8B67;
-    --accent-3: #FE8B67;
-    --accent-4: color-mix(in srgb, #FE8B67, #020202 12%);
-    --accent-5: color-mix(in srgb, #FE8B67, #020202 24%);
-    --red-1: #FF726C;
-    --red-2: #E8605B;
-    --red-3: #E8605B;
-    --red-4: color-mix(in srgb, #E8605B, #020202 12%);
-    --red-5: color-mix(in srgb, #E8605B, #020202 24%);
-    --green-1: #AD9471;
-    --green-2: #9A8261;
-    --green-3: #9A8261;
-    --green-4: color-mix(in srgb, #9A8261, #020202 12%);
-    --green-5: color-mix(in srgb, #9A8261, #020202 24%);
-    --blue-1: #B89F4B;
-    --blue-2: #A48C3E;
-    --blue-3: #A48C3E;
-    --blue-4: color-mix(in srgb, #A48C3E, #020202 14%);
-    --blue-5: color-mix(in srgb, #A48C3E, #020202 26%);
-    --yellow-1: #FFB86B;
-    --yellow-2: #FE8B67;
-    --yellow-3: #FE8B67;
-    --yellow-4: color-mix(in srgb, #FE8B67, #020202 12%);
-    --yellow-5: color-mix(in srgb, #FE8B67, #020202 24%);
-    --purple-1: #C5C287;
-    --purple-2: #B2AF78;
-    --purple-3: #B2AF78;
-    --purple-4: color-mix(in srgb, #B2AF78, #020202 12%);
-    --purple-5: color-mix(in srgb, #B2AF78, #020202 24%);
+    --text-0: #160E0B;
+    --text-1: #FFF8F0;
+    --text-2: #E6D5C5;
+    --text-3: #F4E6D8;
+    --text-4: #BBA595;
+    --text-5: #9C8776;
+    --bg-1: color-mix(in srgb, #291D18, #F4E6D8 18%);
+    --bg-2: color-mix(in srgb, #291D18, #F4E6D8 10%);
+    --bg-3: #1F1511;
+    --bg-4: #291D18;
+    --hover: color-mix(in srgb, #F4E6D8 8%, transparent);
+    --active: color-mix(in srgb, #F4E6D8 14%, transparent);
+    --active-2: color-mix(in srgb, #F4E6D8 20%, transparent);
+    --message-hover: color-mix(in srgb, #F4E6D8 4%, transparent);
+    --accent-new: #F4D22C;
+    --accent-1: #E9CF97;
+    --accent-2: #F4D22C;
+    --accent-3: #F4D22C;
+    --accent-4: color-mix(in srgb, #F4D22C, #160E0B 12%);
+    --accent-5: color-mix(in srgb, #F4D22C, #160E0B 24%);
+    --red-1: #FF7660;
+    --red-2: #EE5540;
+    --red-3: #EE5540;
+    --red-4: color-mix(in srgb, #EE5540, #160E0B 12%);
+    --red-5: color-mix(in srgb, #EE5540, #160E0B 24%);
+    --green-1: #D8BA68;
+    --green-2: #C2A24C;
+    --green-3: #C2A24C;
+    --green-4: color-mix(in srgb, #C2A24C, #160E0B 12%);
+    --green-5: color-mix(in srgb, #C2A24C, #160E0B 24%);
+    --blue-1: #A4C8E2;
+    --blue-2: #7FAACB;
+    --blue-3: #7FAACB;
+    --blue-4: color-mix(in srgb, #7FAACB, #160E0B 14%);
+    --blue-5: color-mix(in srgb, #7FAACB, #160E0B 26%);
+    --yellow-1: #FFE56B;
+    --yellow-2: #F4D22C;
+    --yellow-3: #F4D22C;
+    --yellow-4: color-mix(in srgb, #F4D22C, #160E0B 12%);
+    --yellow-5: color-mix(in srgb, #F4D22C, #160E0B 24%);
+    --purple-1: #F796A9;
+    --purple-2: #E8718A;
+    --purple-3: #E8718A;
+    --purple-4: color-mix(in srgb, #E8718A, #160E0B 12%);
+    --purple-5: color-mix(in srgb, #E8718A, #160E0B 24%);
 }

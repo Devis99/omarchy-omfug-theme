@@ -1,14 +1,14 @@
-/* OMFUG: toner browser chrome, warm grey rules, sticker orange focus. */
+/* OMFUG: club black browser chrome, warm brown rules, taxi yellow focus. */
 :root {
-    --thpm-bg: #090A0B;
-    --thpm-surface: #161718;
-    --thpm-sunken: #040505;
-    --thpm-selection: #51271A;
-    --thpm-fg: #FDE8E2;
-    --thpm-bright: #FFF9F8;
-    --thpm-muted: #8A7872;
-    --thpm-accent: #FE8B67;
-    --thpm-ink: #F1C664;
+    --thpm-bg: #291D18;
+    --thpm-surface: #3A2A23;
+    --thpm-sunken: #1F1511;
+    --thpm-selection: #5C2A1D;
+    --thpm-fg: #F4E6D8;
+    --thpm-bright: #FFF8F0;
+    --thpm-muted: #9C8776;
+    --thpm-accent: #F4D22C;
+    --thpm-ink: #E9CF97;
 
     --zen-colors-primary: var(--thpm-bg) !important;
     --zen-colors-secondary: var(--thpm-surface) !important;

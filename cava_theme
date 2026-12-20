@@ -1,9 +1,8 @@
-# OMFUG: the flyer inks, quiet to loud.
+# OMFUG: the flyer inks, red at the floor, paper white at the top.
 [color]
 gradient = 1
-gradient_color_1 = '#A48C3E'
-gradient_color_2 = '#F1C664'
-gradient_color_3 = '#FDE8E2'
-gradient_color_4 = '#FE8B67'
-gradient_color_5 = '#EE7722'
-gradient_color_6 = '#E8605B'
+gradient_color_1 = '#EE5540'
+gradient_color_2 = '#EC8A3E'
+gradient_color_3 = '#F4D22C'
+gradient_color_4 = '#FFE56B'
+gradient_color_5 = '#F4E6D8'

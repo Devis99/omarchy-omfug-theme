@@ -8,47 +8,51 @@ The material is the gig flyer: photocopier toner, scissors, glue and one spot co
 
 ## Palette
 
-The colours are what a cheap club leaves on black paper: price stickers, amp lights, stale beer, worn wood.
+The colours are a small club at night. The ground is not a neutral black: it is the brown that years of smoke and spilled beer leave behind. Yellow and red lead, orange sits between them, and denim and hot pink are the two guests that stop the room from going all brown.
 
 | Role | Color | Material |
 | --- | --- | --- |
-| Ground | #090A0B | Photocopier black |
-| Shadow | #040505, #020202 | Toner, second pass |
-| Raised surface | #161718 | Black card |
-| Selection | #51271A | Rust on the amp corners |
-| Text | #FDE8E2, #B9A69F, #FFF9F8 | Warm copy paper |
-| Muted text | #8A7872 | Worn-out copy |
-| Focus and active | #FE8B67 | Price sticker orange |
-| Alarm | #E8605B, #FF726C | Count-in red |
-| Orange | #EE7722 | Bass paint |
-| Yellow | #FC9C02, #FFB86B | Amp light |
-| Green | #9A8261, #AD9471 | Club wood |
-| Cyan | #F1C664, #FFDB8C | Light in the club door |
-| Blue | #A48C3E, #B89F4B | Stale beer |
-| Magenta | #B2AF78, #C5C287 | Army surplus |
-| Brown | #9B6A45 | Cigarette burn |
+| Ground | #291D18 | Club black: smoke, beer and brown paint |
+| Shadow | #1F1511, #160E0B | Under the stage |
+| Raised surface | #3A2A23 | Bar wood in the dark |
+| Selection | #5C2A1D | Cracked red leather |
+| Text | #F4E6D8, #BBA595, #FFF8F0 | Copy paper |
+| Muted text | #9C8776 | Worn-out copy |
+| Focus and active | #F4D22C | Taxi yellow |
+| Alarm | #EE5540, #FF7660 | Awning red |
+| Orange | #EC8A3E | Stage light |
+| Yellow | #F4D22C, #FFE56B | Taxi yellow |
+| Green | #C2A24C, #D8BA68 | Cymbal brass |
+| Cyan | #E9CF97, #F6E2B6 | Old tape |
+| Blue | #7FAACB, #A4C8E2 | Faded denim |
+| Magenta | #E8718A, #F796A9 | Hot pink paint |
+| Brown | #95623F | Beer bottle |
 
-Terminal slots keep to this warm family on purpose. The cold blues and the pink belong to the walls, so the paper stays the loudest thing on the screen.
+Brass keeps the green slot and old tape the cyan one, so the terminal never goes cold or minty. Every colour also appears on a wall.
 
 ## Surfaces
 
-Backgrounds stay flat toner; menus sit one step up on black card. Orange marks focus and nothing else. The focused window gets one flat orange line. Red is for errors and for the top of a graph. Borders are thin, with no gradient, no glow and no blur tricks.
+Backgrounds stay flat club black; menus sit one step up. Yellow marks focus, and the focused window gets one flat yellow line.
+
+The rest of the colour goes into the edges, the way posters overlap on a wall: each kind of surface has its own ink. Menus and the launcher are yellow, popups orange, notifications denim. In btop the CPU box is yellow, memory orange, network denim and processes pink, and the graphs inside follow their box. Music bars burn from red at the floor to paper white at the top.
+
+Red means an error, or a graph that is running hot. Borders are thin, with no gradient, no glow and no blur tricks.
 
 ## Walls
 
-One shared black, bone lights, one loud ink. Keep the left side or the centre calm enough for a terminal. The order is a story, though every wall stands alone.
+One shared warm black, bone lights, one loud ink. Keep the left side or the centre calm enough for a terminal. The order is a story, though every wall stands alone.
 
 | Wall | Ink | Intro | Loop |
 | --- | --- | --- | --- |
 | Riff | Denim blue | The needle drops, the picture is stuck down piece by piece | Paper lightning out of the headphones |
-| Door | Blue and door light | Paper wall and speaker arrive | The lamp swings |
-| Count | Red | Four beats bring in the band | Stage lights on one, two, three, four |
-| Crowd | Sticker orange | Singer, microphone and audience stuck down, then one stroke | The stroke is painted over again with every shout, and dries |
-| Room | Pink | Bulbs snap on one by one, then the stroke | Bulbs dip on the loud notes; once, the power goes |
-| Bass | Mustard yellow | Floor, amp, player, then three brush hits | Torn paper off the strings, light along the real cable |
-| Downstroke | Yellow | Three inks slide into register | The photocopier jams on every strum |
+| Door | Denim and yellow light | Paper wall and speaker arrive | The lamp swings |
+| Count | Awning red | Four beats bring in the band | Stage lights on one, two, three, four |
+| Crowd | Coral | Singer, microphone and audience stuck down, then one stroke | The stroke is painted over again with every shout, and dries |
+| Room | Hot pink | Bulbs snap on one by one, then the stroke | Bulbs dip on the loud notes; once, the power goes |
+| Bass | Amber | Floor, amp, player, then three brush hits | Torn paper off the strings, light along the real cable |
+| Downstroke | Taxi yellow | Three inks slide into register | The photocopier jams on every strum |
 | Flyer | Orange | Old posters slapped up, then the sheet lands crumpled and is smoothed flat; the light moves off | Two cars pass, and the headlights drag a shadow across the poster |
-| Dog | Army green | Amp and dog land, then the green is rolled on | The amp hums: slow, grainy ripples through the green, while the dog sleeps on |
+| Dog | Brass | Amp and dog land, then the brass is rolled on | The amp hums: slow, grainy ripples through the paint, while the dog sleeps on |
 
 ## Motion rules
 
@@ -62,6 +66,6 @@ One shared black, bone lights, one loud ink. Keep the left side or the centre ca
 
 ## Guardrails
 
-- Keep orange rare in the interface.
+- Keep the fills brown and the colour in the edges, text and graphs.
 - Do not let two neighbouring walls share an ink.
 - No skulls, pins, anarchy signs or spray-can lettering.

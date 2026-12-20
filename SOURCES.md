@@ -2,7 +2,7 @@
 
 All nine walls started as Midjourney V9 pictures generated for this theme. They show imagined scenes, not real people, bands or documentary photographs. No existing photograph was used as a source.
 
-We then recoloured each picture to one shared palette (photocopier black, bone lights, one loud ink), exported it at 3840 × 2160 as WebP, and made the motion ourselves in code.
+We then recoloured each picture to the theme palette (warm club black, bone lights, one loud ink), exported it at 3840 × 2160 as WebP, and made the motion ourselves in code.
 
 | File | Scene | Midjourney ID |
 | --- | --- | --- |
