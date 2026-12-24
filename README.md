@@ -1,5 +1,7 @@
 <h1 align="center">OMFUG</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/omfug"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>Club black, taxi yellow, awning red, and one loud ink per flyer.</b><br>An Omarchy theme about how punk happened, cut out and pasted up.</p>
 
 <p align="center"><img src="preview.png" alt="OMFUG desktop: the name in cut-out letters, btop, cliamp and cava beside a boy with headphones in front of torn blue paper" width="100%"></p>
