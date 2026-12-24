@@ -59,7 +59,7 @@ One shared warm black, bone lights, one loud ink. Keep the left side or the cent
 - One idea per wall. Never the same effect twice.
 - Hard cuts. Marks are redrawn twelve times a second, like scratches on film. Soft fades only where light or paper needs one.
 - Long quiet stretches; the noise comes in bursts.
-- People and animals stay still, like the photographs they are. Only paper, paint, print and light move.
+- People and animals stay still, like figures on a printed flyer. Only paper, paint, print and light move.
 - Marks come out of something in the picture: a headphone, a mouth, a string, a bulb.
 - No readable words, no music notes.
 - The settled picture is exactly the still.
@@ -67,5 +67,5 @@ One shared warm black, bone lights, one loud ink. Keep the left side or the cent
 ## Guardrails
 
 - Keep the fills brown and the colour in the edges, text and graphs.
-- Do not let two neighbouring walls share an ink.
+- Riff and Door share denim blue. The yellow doorway leads into the stage lights of Count.
 - No skulls, pins, anarchy signs or spray-can lettering.
